@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    font-family: Arial;
+     box-sizing: border-box;
+}
+
+
+.main{
+    width: 100%;
+    background-image:url(123.jpg);
+    background-position: center/cover no-repeat;
+    background-size: cover;
+    height: 20vh;
+
+}
+
+.navbar{
+    width:1200%;
+    height: 75px;
+    margin:auto;
+}
+
+.icon{
+    width: 200px;
+    float: left;
+    height:70px;
+
+}
+
+.logo{
+    color: rgb(233, 18, 179);
+    font-size: 35px;
+    font-family: Arial;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}
+
+.menu{
+    width: 400px;
+    float: left;
+    height: 70px;
+
+}
+
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+
+}
+
+ul li a{
+    text-decoration: none;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+
+ul li a:hover{
+   color: rgb(233, 18, 179)
+}
+
+.search{
+    width: 330px;
+    float: left;
+    margin-left: 270px;
+
+}
+
+.srch{
+    font-family: 'Times New Roman';
+    width:200px;
+    height:40px;
+    background: transparent;
+    border:1px solid black;
+    margin-top: 13px;
+    color:white;
+    border-right: none;
+    font-size: 16px;
+    float: left;
+    padding: 10px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+
+}
+
+.btn{
+    width: 100px;
+    height: 40px;
+    background: rgb(233, 18, 179);
+    border: 2px solid rgb(233, 18, 179);
+    margin-top: 13px;
+    color:#fff;
+    font-size: 15px;
+    border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.btn:focus{
+    outline: none;
+}
+
+.srch:focus{
+    outline:none;
+}
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: rgb(255, 255, 235);
+}
+
+.box{
+    /* border: 2px solid black; */
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding:20px 0px 15px;
+    margin-top: 15px;
+
+
+
+}
+.box-img{
+    height: 300px;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+
+    
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+
+
+}
+.box-content p{
+    color: black;
+}
+
+
